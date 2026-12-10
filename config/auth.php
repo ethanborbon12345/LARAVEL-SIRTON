@@ -14,6 +14,7 @@ return [
     | as required, but they're a perfect start for most applications.
     |
     */
+    
 
     'defaults' => [
         'guard' => env('AUTH_GUARD', 'web'),
